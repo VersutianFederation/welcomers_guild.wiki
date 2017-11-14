@@ -29,7 +29,7 @@ Use the [[Recruitment Telegram]] template for your message, adjusting the intro 
 
 ## Mass Telegrams
 
-After standard referrals, you can use mass telegrams to recruit to many nations at once. For each nation you send a mass telegram to, it consumes one stamp if they receive your telegram.
+After standard recruitment telegrams, you can use mass telegrams to send recruitment telegrams to many nations at once. For each nation you send a mass telegram to, one stamp will be consumed if they receive your telegram.
 
 In addition to being able to send to multiple nations at once, mass telegrams also allow you to view reports about your telegrams, showing their effectiveness and delivery rates. 
 
