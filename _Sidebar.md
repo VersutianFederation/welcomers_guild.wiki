@@ -3,5 +3,5 @@
 [[Welcomer's Guild Manual]]
 
 # Resources
-[[Recruitment Telegram]]
+[[Recruitment Telegram]]  
 [[Welcome Telegram]]
