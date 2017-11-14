@@ -16,9 +16,12 @@ For reaching certain recruitment and onboarding goals, you'll receive RRP:
 
 | Action | RRP |
 | :-------------- | -----: |
+| Standard Telegram | 1 |
+| Mass Telegram (per 100 stamps) | 2 |
+| Recruitment API (per 1 hour) | 3 |
 | New Nation Join | 8 |
-| New Citizen referral | 15 |
-| New Discord referral | 17 |
+| New Citizen referral | 12 |
+| New Discord referral | 14 |
 | New Roleplayer referral | 25 | 
 | New Citizen election participation | 35 |
 
