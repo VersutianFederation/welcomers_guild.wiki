@@ -46,7 +46,7 @@ Starting at 2,000 RRP, when you reach a new thousand mark, you will receive more
 
 | RRP | Access | 
 | :------ | :----- |
-| Under 2,000 | Basic recruitment access |
+| Under 2,000 | No recruitment telegram access, limited to word of mouth |
 | 2,000 | Welcomer's Guild member |
 | 3,000 | 1,000 Telegram Stamps | 
 | 4,000 | Recruitment API access |
