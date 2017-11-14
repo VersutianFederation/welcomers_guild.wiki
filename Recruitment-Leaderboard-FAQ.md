@@ -23,7 +23,8 @@ For reaching certain recruitment and onboarding goals, you'll receive RRP:
 | New Citizen referral | 12 |
 | New Discord referral | 14 |
 | New Roleplayer referral | 25 | 
-| New Citizen election participation | 35 |
+| New Citizen election vote | 35 |
+| New Citizen election race participation | 50 |
 
 These apply to any nations you are recruiting/onboarding. You can gain up to 10,000 RRP.
 
