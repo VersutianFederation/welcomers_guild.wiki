@@ -9,3 +9,4 @@ Welcome to the Versutian Federation Recruitment wiki!
 
 * [[Recruitment Telegram]]
 * [[Welcome Telegram]]
+* [Recruitment Leaderboard](https://recruitment.versutian.site/)
