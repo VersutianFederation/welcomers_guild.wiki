@@ -57,6 +57,6 @@ Starting at 2,000 RRP, when you reach a new thousand mark, you will receive more
 | 9,000 | Postmaster-General Gift |
 | 10,000 | Welcomer's Guild officer |
 
-In addition to reaching milestones, your monthly progression is rewarded as well. For every net 250 RRP you earn each month, you will receive a lootbox which costs 100 RRP to open. Lootboxes will randomly reward you a cosmetic rewards, more RRP, telegram stamps and have a small chance to net you exceedingly rare special rewards.
+In addition to reaching milestones, your monthly progression is rewarded as well. For every net 250 RRP you earn each month, you will receive a lootbox which costs 100 RRP to open. Lootboxes will randomly reward you a cosmetic reward for the forums, more RRP, telegram stamps and have a small chance to get you exceedingly rare special rewards.
 
 Although earning RRP past 10,000 will not contribute to your shown RRP, earnings past 10,000 will still count towards earning lootbox rewards, but cannot be used to pay to open a lootbox.
