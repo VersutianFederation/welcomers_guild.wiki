@@ -38,7 +38,7 @@ Yes, in order to better measure performance and accurately track progression, th
 | Improper onboarding process | -30 | 
 | Abuse of privileges | -2000 |
 
-These apply to any nations you are recruiting/onboarding. The minimum ranking points you can have is 1.
+These apply to any nations you are recruiting/onboarding. The minimum RRP you can have is 1.
 
 ## What does RRP give me?
 
