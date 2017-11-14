@@ -1,6 +1,6 @@
 This is a template that the Ministry of Immigration uses for all Recruitment API telegrams, and one you can use for your own recruitment efforts. Make sure you mark it as a Recruitment telegram when sending it.
 
-***
+---
 
 Hello %nation%,
 
