@@ -1,0 +1,56 @@
+## What is the Recruitment Leaderboard?
+
+The Recruitment Leaderboard is a ranking and progression system for anyone participating in recruitment. It makes recruiting accessible to everyone, while creating a clear path for recruiters to access to new tools as they develop their recruitment skills and learn the process.
+
+## Why are rankings public?
+
+Rankings for the Recruitment Leaderboard will be publicly available for transparency and to display good examples to newer recruiters.
+
+## How can I get on the leaderboard?
+
+Contact the Minister of Immigration and they will register you on the leaderboard, as well as help you and provide instructions for recruitment. You'll start with 2,500 recruitment ranking points (RRP).
+
+## How can I earn RRP?
+
+For reaching certain recruitment and onboarding goals, you'll receive RRP:
+
+| Action | RRP |
+| :-------------- | -----: |
+| New Nation Join | 8 |
+| New Citizen referral | 15 |
+| New Discord referral | 17 |
+| New Roleplayer referral | 25 | 
+| New Citizen election participation | 35 |
+
+These apply to any nations you are recruiting/onboarding. You can gain up to 10,000 RRP.
+
+## Is it possible to lose RRP?
+
+Yes, in order to better measure performance and accurately track progression, there are some ways to lose RRP:
+
+| Action | RRP |
+| :-------------- | -----: |
+| New Nation Leave | -13 |
+| Improper onboarding process | -40 | 
+| Abuse of privileges | -2000 |
+
+These apply to any nations you are recruiting/onboarding. The minimum ranking points you can have is 1.
+
+## What does RRP give me?
+
+Starting at 2,000 RRP, whenever you reach a new thousand mark, you will receive more tools and access for recruiting.
+
+| RRP | Access | 
+| :------ | :----- |
+| Under 2,000 | Basic recruitment access |
+| 2,000 | Welcomer's Guild member |
+| 3,000 | 1,000 Telegram Stamps | 
+| 4,000 | Recruitment API access |
+| 5,000 | Supporter Gift |
+| 6,000 | 1,000 Stamps (Monthly) |
+| 7,000 | 2,500 Stamps (Monthly) |
+| 8,000 | Postmaster Gift |
+| 9,000 | Postmaster-General Gift |
+| 10,000 | Welcomer's Guild officer |
+
+In addition to reaching milestones, your monthly progression is rewarded as well. For every 250 RRP you earn each month, you will receive a lootbox which costs 100 RRP to open. Lootboxes will randomly reward you a cosmetic rewards, more RRP, telegram stamps and have a small chance to net you exceedingly rare special rewards.
