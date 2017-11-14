@@ -53,7 +53,7 @@ Finally, use the [[Recruitment Telegram]] template for your message, adjusting t
 
 Eventually as a member of the Welcomer's Guild, you'll be granted access to the recruitment API, which is basically an automated mass telegram sending system. Every 180 seconds, a recruitment mass telegram will be sent out using someone's computer who is actively running the recruitment API.
 
-Once you're eligible, to use the Recruitment API, you'll need to install [NationStates++](https://nationstatesplusplus.net/install). Unfortunately, this will not work on Firefox so you'll have to use another browser in that case.
+Once you're eligible to do so, you'll need to install [NationStates++](https://nationstatesplusplus.net/install) to use the Recruitment API. Unfortunately, NationStates++ does not work on Firefox so you'll have to use another browser in that case.
 
 First, you'll have to enable showing recruitment progress. Go to your [NS++ Settings](https://www.nationstates.net/page=blank?ns_settings=true) and under NationStates Settings, check the `Show Recruitment Progress` box.
 
