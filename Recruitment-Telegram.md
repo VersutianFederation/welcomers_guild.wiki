@@ -6,7 +6,7 @@ Hello %nation%,
 
 Looking for an active, friendly community with heavy roleplay and politics? [region]The Versutian Federation[/region] might be right for you.
 
-With a rich history, stunning world map and constant new events, our region roleplay is great for anyone wanting to get more out of their NationStates experience. Amass powerful armies to fight in epic multi-alliance wars, carefully do diplomacy with dangerous enemies, and innovate to take your nation's industries to new, inspirational heights.
+With a rich history, stunning world map and constant new events, our region roleplay is great for anyone wanting to get more out of their NationStates experience. Amass powerful armies to fight in epic multi-alliance wars, carefully do diplomacy with dangerous enemies and loyal allies, and innovate to take your nation's industries to new, inspirational heights.
 
 Not a fan of roleplay and just want a place to discuss nation politics? Our Democratic region has monthly elections for our many different ministries, which are always exciting, even if you're not running! In addition to the normal election chatter at the start of each month, nations debate regional political issues like immigration, defense and World Assembly resolutions all throughout the month. All of this has lead to a healthy and fair Constitution and legal code we are proud of. And you can join the effort to improve our government and laws even more! Anyone who becomes a citizen can run for office, draft bills and vote in elections and on legislation! (and becoming a citizen is easy, just register on our forums (https://forums.versutian.site))
 
