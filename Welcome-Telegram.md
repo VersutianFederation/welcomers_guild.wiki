@@ -12,5 +12,5 @@ On behalf of all of our citizens, welcome to the Versutian Federation! We hope t
 
 Respectfully yours,
 
-Humantus,  
+[nation]Humantus[/nation],  
 Minister of Immigration
