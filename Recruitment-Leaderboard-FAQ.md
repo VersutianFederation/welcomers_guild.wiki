@@ -50,7 +50,7 @@ Starting at 2,000 RRP, when you reach a new thousand mark, you will receive more
 | 2,000 | Welcomer's Guild member |
 | 3,000 | 1,000 Telegram Stamps | 
 | 4,000 | Recruitment API access |
-| 5,000 | Supporter Gift |
+| 5,000 | NationStates Supporter Gift |
 | 6,000 | 1,000 Stamps (Monthly) |
 | 7,000 | 2,500 Stamps (Monthly) |
 | 8,000 | Postmaster Gift |
