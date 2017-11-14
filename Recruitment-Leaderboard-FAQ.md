@@ -35,7 +35,7 @@ Yes, in order to better measure performance and accurately track progression, th
 | Action | RRP |
 | :-------------- | -----: |
 | New Nation Leave | -13 |
-| Improper onboarding process | -40 | 
+| Improper onboarding process | -30 | 
 | Abuse of privileges | -2000 |
 
 These apply to any nations you are recruiting/onboarding. The minimum ranking points you can have is 1.
