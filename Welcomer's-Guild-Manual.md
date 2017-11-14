@@ -89,4 +89,4 @@ Towards the end of their first week, they should know about our roleplay, govern
 
 ### Finish Up
 
-You've slowly taken off the "training wheels" at this point. Your new citizen is hopefully becoming a lot more active thanks to your help, and now it's time to say goodbye (well, not really).  As the end of the month approaches, recap the things you've discussed and also congratulate them on any accomplishments or activities they participated in. Tell them that you hope you really helped them get involved in the region and that you'll leave them to it, but you'll always be there for them in case they need help in the future.
+You've slowly taken off the "training wheels" at this point. Your new citizen is hopefully becoming a lot more active thanks to your help, and now it's time to say goodbye (well, not really). As the end of the month approaches, recap the things you've discussed and also congratulate them on any accomplishments or activities they participated in. Tell them that you hope you really helped them get involved in the region and that you'll leave them to it, but you'll always be there for them in case they need help in the future.
