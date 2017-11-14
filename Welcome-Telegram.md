@@ -2,7 +2,7 @@ Here's the welcome telegram, so you get an idea of the information that's alread
 
 ---
 
-Hello %nation%!
+Hello [nation]%nation%[/nation]!
 
 As the Versutian Minister of Immigration, I am happy and honored to welcome you to the Versutian Federation!
 
