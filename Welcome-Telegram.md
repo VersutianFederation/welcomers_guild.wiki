@@ -1,5 +1,7 @@
 Here's the welcome telegram, so you get an idea of the information that's already been presented to new members, and might need to be reinforced.
 
+---
+
 Hello %nation%!
 
 As the Versutian Minister of Immigration, I am happy and honored to welcome you to the Versutian Federation!
