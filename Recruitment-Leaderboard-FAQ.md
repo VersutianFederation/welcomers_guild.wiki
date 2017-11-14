@@ -38,7 +38,7 @@ These apply to any nations you are recruiting/onboarding. The minimum ranking po
 
 ## What does RRP give me?
 
-Starting at 2,000 RRP, whenever you reach a new thousand mark, you will receive more tools and access for recruiting.
+Starting at 2,000 RRP, when you reach a new thousand mark, you will receive more tools and access for recruiting at the end of the month. Rewards of the same type do not accumulate each month (for example, if you ranked up from 5,000 RRP to 7,000 RRP, you would only get 2,500 monthly stamps).
 
 | RRP | Access | 
 | :------ | :----- |
