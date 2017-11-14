@@ -16,5 +16,5 @@ So what are you waiting for? Join [region]The Versutian Federation[/region]!
 
 Signed,
 
-[nation]Your Nation Name[/nation],
+[nation]Your Nation Name[/nation],  
 Position if Applicable
