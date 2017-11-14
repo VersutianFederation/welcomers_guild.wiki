@@ -52,3 +52,41 @@ Finally, use the [[Recruitment Telegram]] template for your message, adjusting t
 ## Recruitment API
 
 Eventually as a member of the Welcomer's Guild, you'll be granted access to the recruitment API, which is basically an automated mass telegram sending system. Every 180 seconds, a recruitment mass telegram will be sent out using someone's computer who is actively running the recruitment API.
+
+Once you're eligible, to use the Recruitment API, you'll need to install [NationStates++](https://nationstatesplusplus.net/install). Unfortunately, this will not work on Firefox so you'll have to use another browser in that case.
+
+First, you'll have to enable showing recruitment progress. Go to your [NS++ Settings](https://www.nationstates.net/page=blank?ns_settings=true) and under NationStates Settings, check the `Show Recruitment Progress` box.
+
+![](https://i.imgur.com/DjJy9Bs.png)  
+![](https://i.imgur.com/t7GqhR2.png)
+
+If you'd like to get an overview of what's happening with recruitment, go to the [NationStates++ Recruitment page](https://www.nationstates.net/page=blank?recruitment=the_versutian_federation).
+
+![](https://i.imgur.com/6R6eK7Z.png)
+![](https://i.imgur.com/pazKKyp.png)
+
+Hourly contribution to recruitment effectiveness is used to calculate your earned RRP from the Recruitment API.
+
+## Welcoming
+
+After you've gotten someone to join the region, it's time to welcome them. Preferrably, you would welcome nations you personally referred but it's ok to coordinate with other Welcomer's Guild members on Discord to make sure everyone gets welcomed at a decent pace. Always make it clear who you are welcoming, to help keep track of progress and prevent confusion.
+
+### Their First Day
+
+So a new nation has just joined the Versutian Federation and has received the automated welcome telegram from the Minister of Immigration! Your job right now is to make sure they're taking everything in well and make sure they understand how to take advantage of the many things we have to offer! 
+
+Since there's so much to keep track of, not just for our region but assuming they're new to NationStates, there's a vast game they've yet to explore and fully grasp. Remember that our community is built on top of the game, and thus it's important to ensure new nations are able to enjoy and understand NationStates to improve retention. Talk to them about if they've joined the forums and Discord, sure, but also check their national happenings for their first few issues, see what choices they've had to make and perhaps use this as discussion material. You can make jokes about how ridiculous NationStates is sometimes, or you can give advice to them based on their goals for their nation. Make sure they feel at home and get an ok grasp of NationStates.
+
+If you've managed to recruit a more senior member of NationStates, jump right into what we have to offer and how we complement NationStates features with our democratic elections, government positions and legislature.
+
+Regardless of the nation, make an effort to get them signed up on the forums and joined on the Discord, but don't push it if they're not ready for it yet.
+
+### Settling In
+
+So it's been a few days where you've been discussing the basics. Depending on where they're at, maybe explain some of the region's history. Give them examples of our systems giving interesting entertainment/drama/activity. Maybe tell them they can be a part of this history. Tell them how they can start to get involved. Also, make sure you integrate them into conversations on Discord. Sometimes people may have a hard time starting a conversation with unfamiliar people, so help them get into a discussion by asking for their input, or by asking them to explain something to the group that they told you about their nation (like a challenging or funny issue).
+
+Towards the end of their first week, they should know about our roleplay, government, legislature and elections. It's a bonus if they consider to run for office or do some politics or RP.
+
+### Finish Up
+
+You've slowly taken off the "training wheels" at this point. Your new citizen is hopefully becoming a lot more active thanks to your help, and now it's time to say goodbye. (well, not really.) As the end of the month approaches, recap the things you've discussed and also congratulate them on any accomplishments or activities they participated in. Tell them that you hope you really helped them get involved in the region and that you'll leave them to it, but you'll always be there for them in case they need help in the future.
