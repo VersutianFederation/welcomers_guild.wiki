@@ -25,7 +25,7 @@ Before you even begin to write your message, remember to mark the telegram for r
 ![](https://i.imgur.com/XPOoDpK.png)
 ![](https://i.imgur.com/1WvvI6h.png)
 
-Use the [[Recruitment Telegram]] template for your message, adjusting the intro and signature as necessary (non-mass telegrams do not support %nation%, so you'll have to replace it with the nation's name). If you hold no government office, you may sign as a Welcomer's Guild member or officer depending on your RPP. After that, double check everything is correct (first impressions are everything), and then click send.
+Use the [[Recruitment Telegram]] template for your message, adjusting the intro and signature as necessary (non-mass telegrams do not support %nation%, so you'll have to replace it with the nation's name). If you hold no government office, you may sign as a Welcomer's Guild member or officer depending on your RRP. After that, double check everything is correct (first impressions are everything), and then click send.
 
 ## Mass Telegrams
 
@@ -47,7 +47,7 @@ Make sure to then mark the telegram as one for recruitment.
 
 ![](https://i.imgur.com/1WvvI6h.png)
 
-Finally, use the [[Recruitment Telegram]] template for your message, adjusting the signature as necessary. If you hold no government office, you may sign as a Welcomer's Guild member or officer depending on your RPP. After that, double check everything is correct (first impressions are everything), and then click send.
+Finally, use the [[Recruitment Telegram]] template for your message, adjusting the signature as necessary. If you hold no government office, you may sign as a Welcomer's Guild member or officer depending on your RRP. After that, double check everything is correct (first impressions are everything), and then click send.
 
 ## Recruitment API
 
