@@ -55,7 +55,7 @@ Eventually as a member of the Welcomer's Guild, you'll be granted access to the 
 
 Once you're eligible to do so, you'll need to install [NationStates++](https://nationstatesplusplus.net/install) to use the Recruitment API. Unfortunately, NationStates++ does not work on Firefox so you'll have to use another browser in that case.
 
-First, you'll have to enable showing recruitment progress. Go to your [NS++ Settings](https://www.nationstates.net/page=blank?ns_settings=true) and under NationStates Settings, check the `Show Recruitment Progress` box.
+First, you'll have to enable showing recruitment progress. Go to your [NS++ Settings](https://www.nationstates.net/page=blank?ns_settings=true) and under NationStates Settings, check the `Show Recruitment Progress` box. If the progress bar gets stuck, you'll have to refresh the page to continue using the recruitment API. NationStates++ is unfortunately buggy, and this happens often. You may want an auto-refresher set to every 3 minutes
 
 ![](https://i.imgur.com/DjJy9Bs.png)  
 ![](https://i.imgur.com/t7GqhR2.png)
