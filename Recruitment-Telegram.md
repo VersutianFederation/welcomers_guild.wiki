@@ -2,7 +2,7 @@ This is a template that the Ministry of Immigration uses for all Recruitment API
 
 ---
 
-Hello %nation%,
+Hello [nation]%nation%[/nation],
 
 Looking for an active, friendly community with heavy roleplay and politics? [region]The Versutian Federation[/region] might be right for you.
 
