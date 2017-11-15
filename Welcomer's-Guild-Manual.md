@@ -69,7 +69,7 @@ Hourly contribution to recruitment effectiveness is used to calculate your earne
 
 ## Welcoming
 
-After you've gotten someone to join the region, it's time to welcome them. Preferrably, you would welcome nations you personally referred but it's ok to coordinate with other Welcomer's Guild members on Discord to make sure everyone gets welcomed at a decent pace. Always make it clear who you are welcoming, to help keep track of progress and prevent confusion.
+After you've gotten someone to join the region, it's time to welcome them. Preferrably, you would welcome nations you personally referred but it's ok to coordinate with other Welcomer's Guild members on Discord to make sure everyone gets welcomed at a decent pace. You can find new joiners [here](https://www.nationstates.net/page=activity/view=region.the_versutian_federation/filter=move). Always make it clear who you are welcoming, to help keep track of progress and prevent confusion.
 
 ### Their First Day
 
