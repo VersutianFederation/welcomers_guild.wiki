@@ -45,7 +45,7 @@ These apply to any nations you are recruiting/onboarding. The minimum RRP you ca
 
 ## What does RRP give me?
 
-Starting at 2,000 RRP, when you reach a new thousand mark, you will receive more tools and access for recruiting at the end of the month. These rewards are only given once per nation.
+Starting at 2,000 RRP, when you reach a new thousand mark, you will receive more tools and access for recruiting at the end of the month. These rewards are only given once per nation and rewards of the same type do not stack. For example, if you have 7,000 RRP or more, you would not get the 1,000 monthly stamps from the 6,000 RRP reward and would just get 2,500 stamps per month.
 
 | RRP | Access | 
 | :------ | :----- |
