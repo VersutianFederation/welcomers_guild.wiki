@@ -2,8 +2,8 @@ Welcome to the Versutian Federation Recruitment wiki!
 
 ## Getting Started
 
-* [[Recruitment Leaderboard FAQ]]
-* [[Welcomer's Guild Manual]]
+* [[Welcomers' Guild Leaderboard FAQ]]
+* [[Welcomers' Guild Manual]]
 
 ## Resources
 
