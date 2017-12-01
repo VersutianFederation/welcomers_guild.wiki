@@ -33,7 +33,7 @@ You also gain bonus WGP based on a formula (`x * (((x / 1000) / sqrt(( x / 1000)
 
 ## What is the Daily Rate?
 
-At 05:00 UTC every day, Welcomers' Guild members will earn WGP according to their Daily Rate. The Daily Rate starts at 5 WGP/day for all members at the start of each month and is capped at 5 WGP/day.
+At 05:01 UTC every day, Welcomers' Guild members will earn WGP according to their Daily Rate. The Daily Rate starts at 5 WGP/day for all members at the start of each month and is capped at 5 WGP/day.
 
 For each day that you do not send a manual recruitment telegram or a welcome telegram, your Daily Rate will decrease by 1 WGP/day, to a minimum of 0 WGP/day.
 
