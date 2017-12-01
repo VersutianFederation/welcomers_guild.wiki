@@ -47,18 +47,18 @@ These apply to any nations you are recruiting/onboarding. The minimum RRP you ca
 
 Starting at 2,000 RRP, when you reach a new thousand mark, you will receive more tools and access for recruiting at the end of the month. These rewards are only given once per nation and rewards of the same type do not stack. For example, if you have 7,000 RRP or more, you would not get the 1,000 monthly stamps from the 6,000 RRP reward and would just get 2,500 stamps per month.
 
-| RRP | Access | 
-| :------ | :----- |
-| Under 2,000 | No recruitment telegram access, limited to word of mouth |
-| 2,000 | Welcomer's Guild member |
-| 3,000 | 1,000 Telegram Stamps | 
-| 4,000 | Recruitment API access |
-| 5,000 | NationStates Supporter Gift |
-| 6,000 | 1,000 Stamps (Monthly) |
-| 7,000 | 2,500 Stamps (Monthly) |
-| 8,000 | Postmaster Gift |
-| 9,000 | Postmaster-General Gift |
-| 10,000 | Welcomer's Guild officer |
+| RRP | Rank | Access | 
+| :------ | :------ | :----- |
+| Under 2,000 | 1 | No recruitment telegram access, limited to word of mouth |
+| 2,000 | 2 | Welcomer's Guild member |
+| 3,000 | 3 | 1,000 Telegram Stamps | 
+| 4,000 | 4 | Recruitment API access |
+| 5,000 | 5 | NationStates Supporter Gift |
+| 6,000 | 6 | 1,000 Stamps (Monthly) |
+| 7,000 | 7  | 2,500 Stamps (Monthly) |
+| 8,000 | 8 | Postmaster Gift |
+| 9,000 | 9 | Postmaster-General Gift |
+| 10,000 | 10 | Welcomer's Guild officer |
 
 In addition to reaching milestones, your monthly progression is rewarded as well. For every net 250 RRP you earn each month, you will receive a lootbox which costs 100 RRP to open. Lootboxes will randomly reward you a cosmetic reward, more RRP, telegram stamps and have a small chance to get you exceedingly rare special rewards.
 
