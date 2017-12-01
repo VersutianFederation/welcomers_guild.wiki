@@ -1,6 +1,6 @@
 # Getting Started
-[[Recruitment Leaderboard FAQ]]  
-[[Welcomer's Guild Manual]]
+[[Welcomers' Guild Leaderboard FAQ]]  
+[[Welcomers' Guild Manual]]
 
 # Resources
 [[Recruitment Telegram]]  
