@@ -29,7 +29,7 @@ For reaching certain recruitment and onboarding goals, you'll receive RRP:
 
 These apply to any nations you are recruiting/onboarding. You can gain up to 10,000 RRP.
 
-You also gain bonus RRP based on a formula (`x(1 + ((x/1000)/sqrt((x/1000)+(x/1000)^2)))`), where x is your base monthly RRP gain that you've earned within a certain thousand bracket. Bonuses do not apply to negative net RRP.
+You also gain bonus RRP based on a formula (`x(1 + ((x/1000)/sqrt((x/1000)+(x/1000)^2)))`), where x is your base monthly RRP gain. Bonuses do not apply to negative net RRP.
 
 ## Is it possible to lose RRP?
 
