@@ -8,7 +8,7 @@ Rankings for the Welcomers' Guild Leaderboard will be publicly available for tra
 
 ## How can I get on the leaderboard?
 
-You can apply to join the Welcomers' Guild on the [leaderboard website](https://wg.versutian.site/), which will then be approved by an officer. You'll start with 2,500 Welcomers' Guild points (WGP) and one lootbox to open for free, which can give you cosmetic rewards, WGP, stamps and exceedingly rare special items.
+You can apply to join the Welcomers' Guild on the [leaderboard website](https://welcomers.versutian.site/), which will then be approved by an officer. You'll start with 2,500 Welcomers' Guild points (WGP) and one lootbox to open for free, which can give you cosmetic rewards, WGP, stamps and exceedingly rare special items.
 
 ## How can I earn WGP?
 
