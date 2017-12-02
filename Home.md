@@ -1,4 +1,4 @@
-Welcome to the Versutian Federation Recruitment wiki!
+Welcome to the Versutian Federation Welcomers' Guild wiki!
 
 ## Getting Started
 
