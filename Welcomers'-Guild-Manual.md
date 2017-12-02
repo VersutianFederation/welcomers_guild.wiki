@@ -73,13 +73,13 @@ After you've gotten someone to join the region, it's time to welcome them. Prefe
 
 ### Their First Day
 
-So a new nation has just joined the Versutian Federation and has received the automated welcome telegram from the Minister of Immigration! Your job right now is to make sure they're taking everything in well and make sure they understand how to take advantage of the many things we have to offer! 
+So a new nation has just joined the Versutian Federation and has received the automated welcome telegram from the Minister of Immigration! Your job right now is to make sure they're taking everything in well and make sure they understand how to take advantage of the many things we have to offer!
 
 Since there's so much to keep track of, not just for our region but assuming they're new to NationStates, there's a vast game they've yet to explore and fully grasp. Remember that our community is built on top of the game, and thus it's important to ensure new nations are able to enjoy and understand NationStates to improve retention. Talk to them about if they've joined the forums and Discord, sure, but also check their national happenings for their first few issues, see what choices they've had to make and perhaps use this as discussion material. You can make jokes about how ridiculous NationStates is sometimes, or you can give advice to them based on their goals for their nation. Make sure they feel at home and get an ok grasp of NationStates.
 
 If you've managed to recruit a more senior member of NationStates, jump right into what we have to offer and how we complement NationStates features with our democratic elections, government positions and legislature.
 
-Regardless of the nation, make an effort to get them signed up on the forums and joined on the Discord, but don't push it if they're not ready for it yet.
+Regardless of the nation, make an effort to get them signed up on the forums and joined on the Discord, but don't push it if they're not ready for it yet. Also, if they happen to be in the World Assembly, make sure you endorse them so they feel right at home.
 
 ### Settling In
 
