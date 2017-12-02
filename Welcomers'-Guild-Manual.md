@@ -1,8 +1,8 @@
-This manual outlines a process for welcoming and onboarding new nation members in the Versutian Federation. This manual can be freely edited by any Welcomer's Guild member, so once you've finished reading and you've gone through the process, you might want to contribute more information to help other recruiters!
+This manual outlines a process for welcoming and onboarding new nation members in the Versutian Federation. This manual can be freely edited by any Welcomers' Guild member, so once you've finished reading and you've gone through the process, you might want to contribute more information to help other recruiters!
 
 ## Recruitment
 
-We'll need to find people to welcome, so recruitment is the first step in the Welcomer's Guild process. There are many different strategies for recruitment, each covered below.
+We'll need to find people to welcome, so recruitment is the first step in the Welcomers' Guild process. There are many different strategies for recruitment, each covered below.
 
 ### Friend Referrals
 
@@ -25,7 +25,7 @@ Before you even begin to write your message, remember to mark the telegram for r
 ![](https://i.imgur.com/XPOoDpK.png)
 ![](https://i.imgur.com/1WvvI6h.png)
 
-Use the [[Recruitment Telegram]] template for your message, adjusting the intro and signature as necessary (non-mass telegrams do not support %nation%, so you'll have to replace it with the nation's name). If you hold no government office, you may sign as a Welcomer's Guild member or officer depending on your RRP. After that, double check everything is correct (first impressions are everything), and then click send.
+Use the [[Recruitment Telegram]] template for your message, adjusting the intro and signature as necessary (non-mass telegrams do not support %nation%, so you'll have to replace it with the nation's name). If you hold no government office, you may sign as a Welcomers' Guild member or officer depending on your WGP. After that, double check everything is correct (first impressions are everything), and then click send.
 
 ## Mass Telegrams
 
@@ -47,11 +47,11 @@ Make sure to then mark the telegram as one for recruitment.
 
 ![](https://i.imgur.com/1WvvI6h.png)
 
-Finally, use the [[Recruitment Telegram]] template for your message, adjusting the signature as necessary. If you hold no government office, you may sign as a Welcomer's Guild member or officer depending on your RRP. After that, double check everything is correct (first impressions are everything), and then click send.
+Finally, use the [[Recruitment Telegram]] template for your message, adjusting the signature as necessary. If you hold no government office, you may sign as a Welcomers' Guild member or officer depending on your WGP. After that, double check everything is correct (first impressions are everything), and then click send.
 
 ## Recruitment API
 
-Eventually as a member of the Welcomer's Guild, you'll be granted access to the recruitment API, which is basically an automated mass telegram sending system. Every 180 seconds, a recruitment mass telegram will be sent out using someone's computer who is actively running the recruitment API.
+Eventually as a member of the Welcomers' Guild, you'll be granted access to the recruitment API, which is basically an automated mass telegram sending system. Every 180 seconds, a recruitment mass telegram will be sent out using someone's computer who is actively running the recruitment API.
 
 Once you're eligible to do so, you'll need to install [NationStates++](https://nationstatesplusplus.net/install) to use the Recruitment API. Unfortunately, NationStates++ does not work on Firefox so you'll have to use another browser in that case.
 
@@ -65,11 +65,11 @@ If you'd like to get an overview of what's happening with recruitment, go to the
 ![](https://i.imgur.com/6R6eK7Z.png)
 ![](https://i.imgur.com/pazKKyp.png)
 
-Hourly contribution to recruitment effectiveness is used to calculate your earned RRP from the Recruitment API.
+Hourly contribution to recruitment effectiveness is used to calculate your earned WGP from the Recruitment API.
 
 ## Welcoming
 
-After you've gotten someone to join the region, it's time to welcome them. Preferrably, you would welcome nations you personally referred but it's ok to coordinate with other Welcomer's Guild members on Discord to make sure everyone gets welcomed at a decent pace. You can find new joiners [here](https://www.nationstates.net/page=activity/view=region.the_versutian_federation/filter=move). Always make it clear who you are welcoming, to help keep track of progress and prevent confusion.
+After you've gotten someone to join the region, it's time to welcome them. Preferrably, you would welcome nations you personally referred but it's ok to coordinate with other Welcomers' Guild members on Discord to make sure everyone gets welcomed at a decent pace. You can find new joiners [here](https://www.nationstates.net/page=activity/view=region.the_versutian_federation/filter=move). Always make it clear who you are welcoming, to help keep track of progress and prevent confusion.
 
 ### Their First Day
 
